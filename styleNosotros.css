@@ -99,7 +99,12 @@ body{
   gap: 20px;
   flex-wrap: wrap;
  }
-
+.nav a{
+  text-decoration: none;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 500
+}
 /* ===== Hero y buscador ===== */
 .hero { }
 .hero__content { }
