@@ -40,9 +40,27 @@ body{
   border: 1.5px solid #374151; }
 
 /* ===== Barra superior ===== */
-.topbar { }
-.topbar__inner { }
-.topbar__links { }
+.topbar {
+  background: linear-gradient(90deg, #00663b 0%, #0d7a47 100%);
+  color: #ffffff;
+  padding: 8px 0;
+ }
+.topbar__inner { 
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.topbar__links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+ }
 
 /* ===== Encabezado y menú ===== */
 .header { }
