@@ -148,14 +148,34 @@ body{
   margin-top: 6px; }
 
 /* ===== Secciones y cuadrículas ===== */
-.section { }
+.section {
+  padding: 48px 0;
+  border-top: 2px solid #00703c;
+ }
+ .section__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+.section__lead {
+  display: inline-block;
+  font-size: 14px;
+  color: #374151;
+  padding-bottom: 10px;
+  border-bottom: 4px solid #00703c;
+  margin-bottom: 28px;
+}
 .section--green { }
 .section--gray { }
 .section__head { }
-.section__title { }
-.section__lead { }
-.grid { }
-.grid--3 { }
+.grid {
+  display: grid;
+  gap: 24px;
+ }
+.grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+ }
 .grid--4 { }
 
 /* ===== Tarjetas (Investigación y Noticias) ===== */
