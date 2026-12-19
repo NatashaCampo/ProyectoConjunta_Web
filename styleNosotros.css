@@ -67,10 +67,15 @@ body{
 }
 /* ===== Encabezado y menú ===== */
 .header { 
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   background-color: #ffffff;
   border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
   padding: 12px 0;
 }
+
 .header__inner {   
   display: flex;
   align-items: center;
