@@ -166,9 +166,7 @@ body{
   border-bottom: 4px solid #00703c;
   margin-bottom: 28px;
 }
-.section--green { }
-.section--gray { }
-.section__head { }
+
 .grid {
   display: grid;
   gap: 24px;
@@ -218,8 +216,55 @@ body{
 }
 
 /* ===== Oferta académica ===== */
-.pills { }
+#oferta.section--green {
+  background-color: #ffffff;
+  border-top: none;
+  padding-bottom: 0;
+  text-align: center;
+}
 
+#oferta .section__title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+#oferta .section__title span {
+  color: #00703c;
+}
+.pills {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 28px;
+ }
+.pills li {
+  display: flex;
+  align-items: center;
+}
+.pills li + li::before {
+  content: "";
+  width: 1px;
+  height: 18px;
+  background-color: #d1d5db;
+}
+.pills a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+  text-decoration: none;
+}
+
+.pills a:hover {
+  color: #00703c;
+}
 /* ===== Alumni ===== */
 .story { }
 
