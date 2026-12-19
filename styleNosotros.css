@@ -61,7 +61,10 @@ body{
   text-transform: uppercase;
   letter-spacing: 0.4px;
  }
-
+.topbar__links a{
+  color: #ffffff;
+  text-decoration: none;
+}
 /* ===== Encabezado y menú ===== */
 .header { }
 .header__inner { }
