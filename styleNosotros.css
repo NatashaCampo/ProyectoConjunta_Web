@@ -13,7 +13,21 @@ body{
   margin: 0 auto;
 
 }
-.btn { }
+.btn { 
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: #2f9e66;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
 .btn--light { }
 .btn--outline { }
 
