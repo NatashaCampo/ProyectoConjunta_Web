@@ -28,8 +28,16 @@ body{
   border: none;
   cursor: pointer;
 }
-.btn--light { }
-.btn--outline { }
+.btn--light {
+  background-color: #ffffff;
+  color: #0d6e43;
+  border-radius: 999px;
+  padding: 6px 18px;
+ }
+.btn--outline {  
+  background-color: transparent;
+  color: #1f2937;
+  border: 1.5px solid #374151; }
 
 /* ===== Barra superior ===== */
 .topbar { }
