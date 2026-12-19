@@ -108,7 +108,7 @@ body{
 /* ===== Hero y buscador ===== */
 .hero {   
   min-height: 460px;
-  background-image: url("campus-sangolqui.jpg"); /* Cambia por el nombre real de tu foto */
+  background-image: url("Imagenes/foto.jpg"); /* Cambia por el nombre real de tu foto */
   background-size: cover;
   background-position: center;
   display: flex;
