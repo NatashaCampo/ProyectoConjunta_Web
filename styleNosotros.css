@@ -1,0 +1,62 @@
+/* ===== Generales y botones ===== */
+.container { }
+.btn { }
+.btn--light { }
+.btn--outline { }
+
+/* ===== Barra superior ===== */
+.topbar { }
+.topbar__inner { }
+.topbar__links { }
+
+/* ===== Encabezado y menú ===== */
+.header { }
+.header__inner { }
+.logo { }
+.logo__mark { }
+.logo__text { }
+.nav { }
+
+/* ===== Hero y buscador ===== */
+.hero { }
+.hero__content { }
+.hero__eyebrow { }
+.search { }
+.search__row { }
+
+/* ===== Secciones y cuadrículas ===== */
+.section { }
+.section--green { }
+.section--gray { }
+.section__head { }
+.section__title { }
+.section__lead { }
+.grid { }
+.grid--3 { }
+.grid--4 { }
+
+/* ===== Tarjetas (Investigación y Noticias) ===== */
+.card { }
+.card--news { }
+.card__link { }
+
+/* ===== Oferta académica ===== */
+.pills { }
+
+/* ===== Alumni ===== */
+.story { }
+
+/* ===== Eventos ===== */
+.events { }
+.event { }
+.event--featured { }
+.event__date { }
+.tag { }
+
+/* ===== Cifras ===== */
+.stats { }
+
+/* ===== Pie de página ===== */
+.footer { }
+.footer__grid { }
+.footer__copy { }
