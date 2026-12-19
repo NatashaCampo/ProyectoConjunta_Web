@@ -1,5 +1,11 @@
 /* ===== Generales y botones ===== */
-.container { }
+.container { 
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-faimily: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+}
 .btn { }
 .btn--light { }
 .btn--outline { }
