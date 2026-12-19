@@ -179,9 +179,43 @@ body{
 .grid--4 { }
 
 /* ===== Tarjetas (Investigación y Noticias) ===== */
-.card { }
+.card {  
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px; }
+  .card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+.card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #111827;
+  margin: 18px 20px 10px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #1f2937;
+  margin: 0 20px 16px;
+}
 .card--news { }
-.card__link { }
+.card__link {  
+  margin: auto 20px 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #00703c;
+  text-decoration: none; }
+  .card__link:hover {
+  text-decoration: underline;
+}
 
 /* ===== Oferta académica ===== */
 .pills { }
