@@ -66,12 +66,39 @@ body{
   text-decoration: none;
 }
 /* ===== Encabezado y menú ===== */
-.header { }
-.header__inner { }
-.logo { }
-.logo__mark { }
-.logo__text { }
-.nav { }
+.header { 
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 0;
+}
+.header__inner {   
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;}
+.logo {   
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #00663b;}
+.logo__mark {  
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 1px; }
+.logo__text {  
+  font-size: 10px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1f2937; }
+.nav {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+ }
 
 /* ===== Hero y buscador ===== */
 .hero { }
