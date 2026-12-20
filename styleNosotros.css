@@ -111,47 +111,142 @@ body{
   font-size: 14px;
   font-weight: 500
 }
-/* ===== Hero y buscador ===== */
-.hero {   
-  min-height: 460px;
-  background-image: url("Imagenes/foto.jpg"); /* Cambia por el nombre real de tu foto */
-  background-size: cover;
-  background-position: center;
+
+/* ===== Portada principal ===== */
+.hero {
+  min-height: 480px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 40, 25, 0.65),
+      rgba(0, 40, 25, 0.08)
+    ),
+    url("Imagenes/portada-espe.jpg") center 45% / cover no-repeat;
   display: flex;
-  align-items: flex-end;
-  padding: 28px 0;
-  border-bottom: 6px solid #168049;}
-.hero__content { 
-  width: fit-content;
-  max-width: 390px;
-  margin-left: 3%;
-  margin-right: auto;
-  padding: 24px;
-  border-radius: 18px;
-  background-color: rgba(236, 238, 232, 0.82);
-  backdrop-filter: blur(8px);
+  align-items: center;
+  padding: 45px 0;
+  border-bottom: 6px solid #168049;
 }
+
+.hero__content {
+  max-width: 500px;
+  margin-left: max(3%, calc((100% - 1280px) / 2));
+  padding: 32px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.93);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+}
+
 .hero__eyebrow {
-  font-size: 20px;
-  font-weight: 800;
-  color: #111827;
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #00703c;
   text-transform: uppercase;
-  line-height: 1.1;
- }
-.search { 
-  font-size: 28px;
-  font-weight: 900;
-  color: #00663b;
-  text-transform: uppercase;
-  margin-bottom: 18px;
-}
-.search{
   margin-bottom: 12px;
 }
-.search__row {  
+
+.hero__content h1 {
+  font-size: 34px;
+  color: #00663b;
+  margin-bottom: 12px;
+}
+
+.hero__content p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #374151;
+  margin-bottom: 22px;
+}
+
+.hero__buttons {
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero__buttons .btn--outline {
+  color: #00663b;
+  border-color: #00663b;
+}
+
+/* ===== Buscador académico ===== */
+.academic-search {
+  background: #f5f8f6;
+  padding: 38px 0 42px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.academic-search h2 {
+  font-size: 45px;
+  color: #00663b;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.academic-search h2 span {
+  color: #111827;
+}
+
+.academic-search p {
+  font-size: 18px;
+  color: #00663b;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.academic-search__form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.academic-search__field select {
+  width: 170px;
+  padding: 9px 12px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.academic-search__form > .btn {
+  min-height: 36px;
+  padding: 9px 16px;
+  border-radius: 5px;
+}
+
+.academic-search__field {
+  display: flex;
+  flex-direction: column;
   gap: 8px;
-  margin-top: 6px; }
+}
+
+.academic-search__field label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.academic-search__field select {
+  width: 100%;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.academic-search__form > .btn {
+  min-height: 40px;
+  border-radius: 6px;
+}
+
 
 /* ===== Secciones y cuadrículas ===== */
 .section {
@@ -838,4 +933,14 @@ body{
   text-decoration: none;
   font-weight: 700;
 }
+.search-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
 
+.search-icon {
+  font-size: 20px;
+  line-height: 1;
+}
