@@ -296,31 +296,88 @@
   </div>
 </section>
 
-    <!-- Eventos -->
-    <section class="section">
-      <div class="container">
-        <div class="section__head">
-          <h2 class="section__title">Eventos</h2>
-          <a class="card__link" href="#">Ver todos los eventos</a>
-        </div>
-        <div class="events">
-          <article class="event event--featured">
-            <span class="tag">Destacado</span>
-            <h3>Novena Navideña</h3>
-            <p>Encuentro de la comunidad universitaria.</p>
-            <p><time datetime="2026-12-11">11 dic</time> – <time datetime="2026-12-22">22 dic 2026</time></p>
-          </article>
-          <article class="event">
-            <time class="event__date" datetime="2026-12-23">23<br>DIC</time>
-            <div><h3>Misa Navideña</h3><p>09:00 · Coliseo Grad. Miguel Iturralde</p></div>
-          </article>
-          <article class="event">
-            <time class="event__date" datetime="2026-12-23">23<br>DIC</time>
-            <div><h3>Pase del niño</h3><p>10:00 · Coliseo Grad. Miguel Iturralde</p></div>
-          </article>
+
+<!-- Eventos -->
+<section class="section section--events">
+  <div class="container">
+
+    <div class="section__head">
+      <div>
+        <h2 class="section__title">Eventos</h2>
+        <p class="events__subtitle">
+          Revisa todas las actividades que ofrece la ESPE para distintos tipos de público.
+        </p>
+      </div>
+      <a class="card__link" href="#">Ver todos los eventos</a>
+    </div>
+
+    <div class="events__filters">
+      <input type="search" placeholder="Buscar eventos...">
+
+      <select>
+        <option value="">Todos los tipos</option>
+        <option>Congreso</option>
+        <option>Convocatoria</option>
+        <option>Encuentro</option>
+        <option>Feria</option>
+        <option>Seminario</option>
+      </select>
+
+      <select>
+        <option value="">Todas las sedes</option>
+        <option>Sangolquí</option>
+        <option>Latacunga</option>
+        <option>Santo Domingo</option>
+      </select>
+    </div>
+
+    <div class="events">
+
+      <article class="event event--featured">
+        <span class="tag">Destacado</span>
+        <h3>Novena Navideña</h3>
+        <p>La Universidad de las Fuerzas Armadas ESPE invita a la comunidad universitaria a participar en la Novena Navideña, un espacio de encuentro,…</p>
+        <p>
+          <time datetime="2026-12-11">11 dic</time> –
+          <time datetime="2026-12-22">22 dic 2026</time>
+        </p>
+        <p>Patera de la Universidad</p>
+        <a href="#" class="event__btn">Ver detalles</a>
+      </article>
+
+      <div class="events__bar">
+        <h3 class="events__bar-title">Próximos eventos</h3>
+        <div class="events__arrows">
+          <button type="button" aria-label="Anterior">&lt;</button>
+          <button type="button" aria-label="Siguiente">&gt;</button>
         </div>
       </div>
-    </section>
+
+      <article class="event">
+        <time class="event__date" datetime="2026-12-23">23<br>DIC</time>
+        <div>
+          <h3>Misa Navideña</h3>
+          <p>23 de diciembre</p>
+          <p>09:00</p>
+          <p>Coliseo Grad. Miguel Iturralde</p>
+        </div>
+        <a href="#" class="event__btn">Ver detalles</a>
+      </article>
+
+      <article class="event">
+        <time class="event__date" datetime="2026-12-23">23<br>DIC</time>
+        <div>
+          <h3>Pase del niño</h3>
+          <p>23 de diciembre</p>
+          <p>10:00</p>
+          <p>Coliseo Grad. Miguel Iturralde</p>
+        </div>
+        <a href="#" class="event__btn">Ver detalles</a>
+      </article>
+
+    </div>
+  </div>
+</section>
 
     <!-- Cifras -->
    <section class="section section--green section--certs">
