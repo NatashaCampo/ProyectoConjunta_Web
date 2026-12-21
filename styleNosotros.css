@@ -944,3 +944,44 @@ body{
   font-size: 20px;
   line-height: 1;
 }
+.section-title span {
+  color: #168049;
+}
+/* ===== Tarjetas de investigación ===== */
+
+#investigacion .card {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+
+#investigacion .card__image {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+}
+
+#investigacion .card h3,
+#investigacion .card p,
+#investigacion .card .card__link {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+#investigacion .card h3 {
+  margin-top: 18px;
+}
+
+#investigacion .card p {
+  margin-bottom: 16px;
+}
+
+#investigacion .card .card__link {
+  display: inline-block;
+  margin-bottom: 20px;
+}
