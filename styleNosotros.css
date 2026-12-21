@@ -384,15 +384,29 @@ body{
 }
 
 #oferta .section__title {
-  font-size: 26px;
+  display: inline-block;
+  position: relative;
+  font-size: 29px;
   font-weight: 800;
   color: #111827;
-  margin-bottom: 24px;
+  margin-bottom: 30px;
+  padding-bottom: 12px;
 }
+
 
 #oferta .section__title span {
   color: #00703c;
 }
+#oferta .section__title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -12px;
+  right: -12px;
+  height: 2px;
+  background-color: #00703c;
+}
+
 .pills {
   list-style: none;
   display: flex;
@@ -415,9 +429,9 @@ body{
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 18px;
-  font-size: 13px;
-  font-weight: 500;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: 600;
   color: #111827;
   text-decoration: none;
 }
@@ -430,30 +444,29 @@ body{
   flex-direction: column;
   gap: 8px;
   overflow: hidden;
+  width: 100%;
 }
 
 .mosaic__row {
   display: flex;
   gap: 8px;
   height: 230px;
-  margin: 0 -28px;
+  margin: 0 -35px;
 }
+
 .mosaic__item {
   position: relative;
   flex: 1;
+  min-width: 0;
   overflow: hidden;
   transform: skewX(-12deg);
 }
-
-.mosaic__item--wide {
-  flex: 1.85;
-}
 .mosaic__item img {
-  width: 122%;
-  height: 100%;
-  object-fit: cover;
   display: block;
-  margin-left: -11%;
+  width: 125%;
+  height: 100%;
+  margin-left: -12.5%;
+  object-fit: cover;
   transform: skewX(12deg);
 }
 .mosaic__play {
