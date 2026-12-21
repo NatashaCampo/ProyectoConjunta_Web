@@ -1477,3 +1477,57 @@ body {
 img {
   max-width: 100%;
 }
+/* ===== Menú hamburguesa ===== */
+
+/* Ocultar controles en escritorio */
+.menu-toggle__input,
+.menu-toggle__button {
+  display: none;
+}
+
+/* Activar menú hamburguesa en móviles */
+@media (max-width: 768px) {
+
+  .header__inner {
+    position: relative;
+  }
+
+  .menu-toggle__input {
+    display: none;
+  }
+
+  .menu-toggle__button {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 23px;
+    cursor: pointer;
+  }
+
+  .menu-toggle__button span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #00663b;
+    border-radius: 3px;
+  }
+
+  /* Ocultar navegación inicialmente */
+  .header nav {
+    display: none;
+    width: 100%;
+  }
+
+  /* Mostrar navegación al pulsar el icono */
+  #menu-toggle:checked ~ nav {
+    display: block;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 0 8px;
+  }
+}
